@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Antique Mardol Restaurant – Goan & Indian Dining in Verna, Goa</title>
+    <meta
+      name="description"
+      content="Dine at Antique Mardol Restaurant on the Panaji–Farmagudi–Margao Hwy Bypass Rd, Verna, Goa. Rated 4.1/5 from 1.9K reviews. View menu, split lunch & dinner hours, gallery, and book a table."
+    />
+    <meta
+      name="keywords"
+      content="Antique Mardol Restaurant, Verna Goa restaurant, Goan food Verna, Panaji Farmagudi Margao Highway restaurant, seafood Goa, family dining Verna"
+    />
+    <meta name="theme-color" content="#9E3A26" />
+
+    <!-- OpenGraph / Social Share Cards -->
+    <meta property="og:type" content="restaurant.restaurant" />
+    <meta property="og:site_name" content="Antique Mardol Restaurant" />
+    <meta
+      property="og:title"
+      content="Antique Mardol Restaurant – Goan & Indian Dining in Verna, Goa"
+    />
+    <meta
+      property="og:description"
+      content="Heritage Goan seafood, tandoor, biryanis, and coastal hospitality on the Verna highway bypass in Goa. Open for split lunch & dinner service."
+    />
+    <meta property="og:locale" content="en_IN" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Antique Mardol Restaurant – Goan & Indian Dining in Verna, Goa"
+    />
+    <meta
+      name="twitter:description"
+      content="Rated 4.1/5 from 1.9K Google reviews. Explore our menu, split lunch and dinner hours, gallery, and reserve your table in Verna, Goa."
+    />
+
+    <!-- Typography: Fraunces (Display Serif) + Plus Jakarta Sans (Readable Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Schema.org Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Antique Mardol Restaurant",
+        "description": "Warm heritage-inspired dining serving Goan specialties, fresh coastal seafood, Indian mains, tandoor dishes, and biryanis in Verna, Goa.",
+        "servesCuisine": ["Goan", "Indian", "Seafood", "Tandoor", "Biryani"],
+        "telephone": "+919764995298",
+        "priceRange": "₹₹",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Panaji - Farmagudi - Margao Hwy Bypass Rd, Verna",
+          "addressLocality": "Verna, Panjim",
+          "addressRegion": "Goa",
+          "postalCode": "403722",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 15.3738995,
+          "longitude": 73.9260713
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.1",
+          "reviewCount": "1900",
+          "bestRating": "5",
+          "worstRating": "1"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Monday",
+            "opens": "12:30",
+            "closes": "16:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Monday",
+            "opens": "19:00",
+            "closes": "22:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "12:00",
+            "closes": "16:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+            "opens": "19:00",
+            "closes": "22:30"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Sunday",
+            "opens": "12:00",
+            "closes": "16:00"
+          },
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": "Sunday",
+            "opens": "19:00",
+            "closes": "23:30"
+          }
+        ]
+      }
+    </script>
+
+    <!-- Prevent flash of wrong theme on initial load -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('antique_mardol_theme');
+          if (saved === 'dark' || (!saved && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

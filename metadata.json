@@ -1,0 +1,6 @@
+{
+  "name": "Antique Mardol Restaurant",
+  "description": "Heritage Goan and Indian dining on the Panaji–Farmagudi–Margao Hwy Bypass Road in Verna, Goa. Explore our menu, split lunch and dinner hours, gallery, reviews, and satellite location map.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

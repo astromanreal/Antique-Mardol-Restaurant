@@ -1,0 +1,105 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Heritage palette tokens */
+  --color-terracotta: #9e3a26;
+  --color-terracotta-dark: #7f2d1d;
+  --color-terracotta-soft: #c85a42;
+  --color-brass: #b0873e;
+  --color-brass-light: #d4af63;
+  --color-cream: #faf5ee;
+  --color-cream-soft: #f2eae0;
+  --color-charcoal: #1e1b18;
+  --color-charcoal-deep: #141210;
+  --color-charcoal-surface: #1e1a17;
+  --color-charcoal-elevated: #27221e;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #faf5ee;
+    color: #1e1b18;
+    transition: background-color 220ms cubic-bezier(0.16, 1, 0.3, 1),
+      color 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .dark body {
+    background-color: #141210;
+    color: #f4eee5;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #9e3a26;
+    outline-offset: 2px;
+  }
+
+  .dark :focus-visible {
+    outline-color: #d4af63;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Gentle reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle heritage double-rule motif */
+.heritage-rule {
+  height: 1px;
+  background-image: linear-gradient(
+    to right,
+    transparent,
+    rgba(176, 135, 62, 0.45) 18%,
+    rgba(176, 135, 62, 0.45) 82%,
+    transparent
+  );
+}
+
+.dark .heritage-rule {
+  background-image: linear-gradient(
+    to right,
+    transparent,
+    rgba(212, 175, 99, 0.4) 18%,
+    rgba(212, 175, 99, 0.4) 82%,
+    transparent
+  );
+}
